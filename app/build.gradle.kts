@@ -1,18 +1,16 @@
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
 android {
     namespace = "dev.mazhar.liquidglass"
-    compileSdk = 37
-    buildToolsVersion = "37.0.0"
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "dev.mazhar.liquidglass"
         minSdk = 26
-        targetSdk = 37
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0-test"
     }
